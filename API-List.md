@@ -5,7 +5,7 @@
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [API List](https://github.com/DeclanBuckley/hello-world.wiki.git/wiki/API List)
+  * [API List](https://github.com/DeclanBuckley/hello-world.wiki.git/wiki/APIList)
 
 
 
