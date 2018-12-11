@@ -52,3 +52,27 @@ Example response:
 ```
 
 
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>called back info about root dir, wiki dir and wiki repo url</p></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
