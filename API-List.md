@@ -1,1 +1,2 @@
-[Languages](https://github.com/DeclanBuckley/hello-world.wiki.git)
+
+This wiki is an example of organising your github wiki navigation in order to be used with the npm github-wiki-sidebar module to automatically generate a beautified wiki menu. You can get rid of your huge README.md files by breaking them in a project wiki with multiple pages.
