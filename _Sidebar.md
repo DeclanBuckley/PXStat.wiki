@@ -10,7 +10,7 @@
     * [Navigation](https://github.com/DeclanBuckley/hello-world/wiki/System%3A-Navigation)
       * [Product](https://github.com/DeclanBuckley/hello-world/wiki/Navigation%3A-Product)
       * [Subject](https://github.com/DeclanBuckley/hello-world/wiki/Navigation%3A-Subject)
-   * [Settings](https://github.com/DeclanBuckley/hello-world/wiki/System%3A-Settings)
+    * [Settings](https://github.com/DeclanBuckley/hello-world/wiki/System%3A-Settings)
       * [Copyright](https://github.com/DeclanBuckley/hello-world/wiki/Settings%3A-Copyright)
       * [Format](https://github.com/DeclanBuckley/hello-world/wiki/Settings%3A-Format)
 
