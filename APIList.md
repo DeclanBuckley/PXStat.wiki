@@ -1,6 +1,6 @@
   * [APIDocumentation](https://github.com/DeclanBuckley/hello-world/wiki/APIDocumentation)
-  * [Data](https://github.com/DeclanBuckley/hello-world/wiki/Data)
-  * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Tutorial-mode)
+  * [Data:Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data)
+    * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Tutorial-mode)
   * [Usage](https://github.com/DeclanBuckley/hello-world/wiki/Usage)
     * [Tutorial mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Init-mode)
