@@ -52,39 +52,9 @@ Example response:
 ```
 
 
-<div class="description">
-<p>Clones the wiki project of the project in the current directory</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>cb</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="description last"><p>called back info about root dir, wiki dir and wiki repo url</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js">lib/clone-wiki.js</a>
-<span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js#L42">lineno 42</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
+<h3 class="subsection-title">Methods</h3>
+<dl>
+
 <dt>
 <h4 class="name" id="commitWiki"><span class="type-signature">&lt;static> </span>commitWiki<span class="signature">(repo, cb)</span><span class="type-signature"></span></h4>
 </dt>
