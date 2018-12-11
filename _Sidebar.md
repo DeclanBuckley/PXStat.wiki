@@ -2,10 +2,10 @@
   * [Data](https://github.com/DeclanBuckley/hello-world/wiki/Data)
     * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Matrix)
     * [Release](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Release)
-  * [Usage](https://github.com/DeclanBuckley/hello-world/wiki/Usage)
-    * [Tutorial mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Command-line-modifiers)
+  * [Security](https://github.com/DeclanBuckley/hello-world/wiki/Security)
+    * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Account)
+    * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Group)
+    * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Privilege)
   * [Roadmap](https://github.com/DeclanBuckley/hello-world/wiki/Roadmap)
 
 
