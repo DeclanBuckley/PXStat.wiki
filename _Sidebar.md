@@ -3,9 +3,9 @@
     * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Matrix)
     * [Release](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Release)
   * [Security](https://github.com/DeclanBuckley/hello-world/wiki/Security)
-    * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Account)
-    * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Group)
-    * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Privilege)
+    * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Security%3A-Account)
+    * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Security%3A-Group)
+    * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Security%3A-Privilege)
   * [Roadmap](https://github.com/DeclanBuckley/hello-world/wiki/Roadmap)
 
 
