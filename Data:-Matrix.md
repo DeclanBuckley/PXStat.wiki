@@ -5,7 +5,7 @@ Matrix API Details
 
 | Namespaces | Class | Method | Authentication | Privilege | Parameters |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| git status | List all new or modified files |
+| PxStat.System.Settings | Language_API | Read | Anonymous | None |{"LngIsoCode":"char(2)"} |
 
 
 **Data examples**
@@ -14,6 +14,6 @@ Partial data is allowed.
 
 ```json
 {
-    "first_name": "John"
+    "LNG_ISO_CODE": "en"
 }
 ```
