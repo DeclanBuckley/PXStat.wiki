@@ -1,5 +1,5 @@
   * [APIDocumentation](https://github.com/DeclanBuckley/hello-world/wiki/APIDocumentation)
-  * [Installation](https://github.com/DeclanBuckley/hello-world/wiki/Installation)
+  * [Data](https://github.com/DeclanBuckley/hello-world/wiki/Data)
   * [Usage](https://github.com/DeclanBuckley/hello-world/wiki/Usage)
     * [Tutorial mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/DeclanBuckley/hello-world/wiki/Usage%3A-Init-mode)
