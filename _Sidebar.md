@@ -13,7 +13,7 @@
     * Settings
       * [Copyright](https://github.com/DeclanBuckley/hello-world/wiki/Copyright)
       * [Format](https://github.com/DeclanBuckley/hello-world/wiki/Format)
-      * [Language](https://github.com/DeclanBuckley/hello-world/wiki/Language)
+      * [Language](https://github.com/DeclanBuckley/hello-world/wiki/API_Language)
 
 
 
