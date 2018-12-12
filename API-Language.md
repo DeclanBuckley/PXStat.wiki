@@ -1,14 +1,11 @@
 ## Create
 This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
 
-**Authentication:** 
-  `Anonymous` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** 
-  `None` 
+**Privilege :** `None` 
 
-**Method:** 
-  `PxStat.System.Settings.Language_API.Read`
+**Method:** `PxStat.System.Settings.Language_API.Read`
 
 **Parameters:**
 
@@ -27,14 +24,11 @@ This method without any parameters will return the featured models from the fron
 ## Read
 This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
 
-**Authentication:** 
-  `Anonymous` 
+**Authentication:** `Anonymous` 
 
-**Privilege :** 
-  `None` 
+**Privilege :** `None` 
 
-**Method:** 
-  `PxStat.System.Settings.Language_API.Read`
+**Method:** `PxStat.System.Settings.Language_API.Read`
 
 **Parameters:**
 
