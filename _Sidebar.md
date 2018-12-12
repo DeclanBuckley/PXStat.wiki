@@ -1,6 +1,6 @@
   * [APIDocumentation](https://github.com/DeclanBuckley/hello-world/wiki/APIDocumentation)
   * [Data](https://github.com/DeclanBuckley/hello-world/wiki/Data)
-    * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Matrix)
+    * [Matrix](https://github.com/DeclanBuckley/hello-world/wiki/Matrix)
     * [Release](https://github.com/DeclanBuckley/hello-world/wiki/Data%3A-Release)
   * [Security](https://github.com/DeclanBuckley/hello-world/wiki/Security)
     * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Account)
