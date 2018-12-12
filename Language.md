@@ -1,17 +1,15 @@
-## Read
+# Read
 This method without any parameters will return the featured models from the front page of OurBricks. If the ``q`` parameter is given, it will instead search the database for the given query. This resource accepts only ``GET`` requests.
 
 
-### Method
-
-**Method**
+**Method:** `PxStat.System.Settings.Language_API.Read`
 
 
 
 
 | Namespaces | Class | Method | Authentication | Privilege | Parameters |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| PxStat.System.Settings | Language_API | Read | Anonymous | None |{"LngIsoCode":"char(2)"} |
+| PxStat.System.Settings | **Language_API** | Read | Anonymous | None |{"LngIsoCode":"char(2)"} |
 
 
 
