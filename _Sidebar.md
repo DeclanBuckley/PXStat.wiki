@@ -6,7 +6,7 @@
     * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Account)
     * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Group)
     * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Privilege)
-  *System
+  * System
     * Navigation
       * [Product](https://github.com/DeclanBuckley/hello-world/wiki/Product)
       * [Subject](https://github.com/DeclanBuckley/hello-world/wiki/Subject)
