@@ -3,7 +3,8 @@ This method without any parameters will return the featured models from the fron
 
 
 ### Method
- 
+
+**Method**
 
 
 
