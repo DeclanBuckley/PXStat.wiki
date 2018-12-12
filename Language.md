@@ -95,7 +95,7 @@ Example response:
 <td class="type">
 <span class="param-type">String</span>
 </td>
-<td class="description last"><p>directory into which the repo is currenly checked out</p></td>
+<td class="description last"><p>directory into which the repo is currently checked out</p></td>
 </tr>
 </tbody>
 </table>
