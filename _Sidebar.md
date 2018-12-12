@@ -6,11 +6,11 @@
     * [Account](https://github.com/DeclanBuckley/hello-world/wiki/Account)
     * [Group](https://github.com/DeclanBuckley/hello-world/wiki/Group)
     * [Privilege](https://github.com/DeclanBuckley/hello-world/wiki/Privilege)
-  * [System]
-    * [Navigation]
+  *System
+    * Navigation
       * [Product](https://github.com/DeclanBuckley/hello-world/wiki/Product)
       * [Subject](https://github.com/DeclanBuckley/hello-world/wiki/Subject)
-    * [Settings]
+    * Settings
       * [Copyright](https://github.com/DeclanBuckley/hello-world/wiki/Copyright)
       * [Format](https://github.com/DeclanBuckley/hello-world/wiki/Format)
       * [Language](https://github.com/DeclanBuckley/hello-world/wiki/Language)
